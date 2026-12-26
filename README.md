@@ -28,34 +28,37 @@ An interactive Power BI dashboard that analyzes the performance of 10K marketing
 ### 1. Home Page
 A cover page with the dashboard title and navigation buttons to all pages.
 
+![Home Page](images/Model_1.png)
+
 ### 2. Overview
 KPI cards for Total Budget, Total Revenue, Total Profit, Total Clicks, Total Conversions, Conversion Rate, Cost Per Click, Total Units, Number of Campaigns, and the percentage of campaigns below budget, plus revenue versus budget by year.
 
+![Overview](images/Model_1.png)
 
 ### 3. Platform and Keyword Performance
 Revenue and budget by platform, number of campaigns by platform, conversion rate by platform, and revenue by keyword, with a Budget Band slicer.
 
-
+![Platform and Keyword Performance](images/Model_1.png)
 
 ### 4. Budget Efficiency
 Revenue, budget, and average revenue by budget band, a budget versus revenue scatter plot for each campaign, and the number of campaigns under break-even by budget band, with a Break-even Status slicer.
 
-
+![Budget Efficiency](images/Model_1.png)
 
 ### 5. Pricing and Promotions
 Revenue by bundle price band and discount band, average revenue by platform, and average satisfaction by discount band, with a Bundle Price Band slicer.
 
-
+![Pricing and Promotions](images/Model_1.png)
 
 ### 6. Customers and Subscriptions
 Average satisfaction by subscription tier and platform, revenue by subscription tier and subscription length band, and the number of campaigns by tier, with a Subscription Length Band slicer.
 
-
+![Customers and Subscriptions](images/Model_1.png)
 
 ### 7. Time Trends
 Revenue by day of the week, by month and quarter, and by year, with a Day Name slicer.
 
-
+![Time Trends](images/Model_1.png)
 
 ## Key Findings
 
