@@ -38,12 +38,12 @@ KPI cards for Total Budget, Total Revenue, Total Profit, Total Clicks, Total Con
 ### 3. Platform and Keyword Performance
 Revenue and budget by platform, number of campaigns by platform, conversion rate by platform, and revenue by keyword, with a Budget Band slicer.
 
-![Platform and Keyword Performance](images/Model_1.png)
+![Platform and Keyword Performance](images/Platform_and_Keyword_Performance.png)
 
 ### 4. Budget Efficiency
 Revenue, budget, and average revenue by budget band, a budget versus revenue scatter plot for each campaign, and the number of campaigns under break-even by budget band, with a Break-even Status slicer.
 
-![Budget Efficiency](images/Model_1.png)
+![Budget Efficiency](images/Budget_Efficiency.png)
 
 ### 5. Pricing and Promotions
 Revenue by bundle price band and discount band, average revenue by platform, and average satisfaction by discount band, with a Bundle Price Band slicer.
