@@ -53,7 +53,7 @@ Revenue by bundle price band and discount band, average revenue by platform, and
 ### 6. Customers and Subscriptions
 Average satisfaction by subscription tier and platform, revenue by subscription tier and subscription length band, and the number of campaigns by tier, with a Subscription Length Band slicer.
 
-![Customers and Subscriptions](images/Customers_and_Subscribtions.png)
+![Customers and Subscriptions](images/Customers_and_Subscriptions.png)
 
 ### 7. Time Trends
 Revenue by day of the week, by month and quarter, and by year, with a Day Name slicer.
